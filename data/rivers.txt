@@ -1,0 +1,10 @@
+Cagayan River 505 Luzon
+Rio Grande de Mindanao 373 Mindanao
+Agusan River 350 Mindanao
+Pampanga River 260 Luzon
+Abra River 178 Luzon
+Pasig River 27 Luzon
+Ilog River 166 Visayas
+Panay River 168 Visayas
+Tagum River 85 Mindanao
+Agno River 206 Luzon

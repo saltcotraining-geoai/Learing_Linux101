@@ -1,0 +1,10 @@
+Forest
+Grassland
+Agricultural
+Urban
+Water
+Wetland
+Barren
+Shrubland
+Mangrove
+Plantation

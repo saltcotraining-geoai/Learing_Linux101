@@ -1,0 +1,11 @@
+name,lat,lon,elevation,region
+Baguio,16.412,120.593,1500,CAR
+Manila,14.599,120.984,10,NCR
+Cebu,10.315,123.885,20,Visayas
+Davao,7.191,125.455,30,Mindanao
+Banaue,16.912,121.061,1200,CAR
+Zamboanga,6.921,122.074,15,Mindanao
+Iloilo,10.720,122.562,10,Visayas
+Tagaytay,14.100,120.940,640,CALABARZON
+Legazpi,13.133,123.733,50,Bicol
+Tuguegarao,17.613,121.727,25,Cagayan Valley
